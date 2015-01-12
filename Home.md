@@ -5,5 +5,5 @@ Thanks for your interest in this project! In this wiki, we'll be documenting, di
 Our current pages:
 
 [Issue Priorities](../Issue-Priorities)  
-[Software Updates](../Software-Updates)  
+[Software Updates](../Software Updates)  
 
