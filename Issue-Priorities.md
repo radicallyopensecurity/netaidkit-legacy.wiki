@@ -12,3 +12,4 @@ This page prioritises the various issues in Github in _first to be worked on_ - 
 5. [Password functionality](../issues/5)
 6. [Allow user to upload / delete ovpn files](../issues/8)
 6. [Feedback in web interface when connecting to Tor/VPN](../issues/2)
+6. [Implement 'internet detect' script](../issues/9)
