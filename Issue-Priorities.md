@@ -10,4 +10,5 @@ This page prioritises the various issues in Github in _first to be worked on_ - 
 4. [Time configuration](../issues/7)
 4. [Start/Stop Tor on demand instead of 'always on'](../issues/1)
 5. [Password functionality](../issues/5)
+6. [Allow user to upload / delete ovpn files](../issues/8)
 6. [Feedback in web interface when connecting to Tor/VPN](../issues/2)
